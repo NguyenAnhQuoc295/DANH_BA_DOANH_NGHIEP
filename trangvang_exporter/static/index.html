@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IMM BDA</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark">IMM</span>
+          <div>
+            <h1>IMM BDA</h1>
+            <p id="statusText">Sẵn sàng</p>
+          </div>
+        </div>
+
+        <form class="searchbar" id="searchForm">
+          <label for="queryInput">Từ khóa ngành</label>
+          <input id="queryInput" name="q" type="search" value="Gạo" autocomplete="off" />
+          <button type="submit" class="button primary">Tìm</button>
+          <button type="button" class="button export" id="exportButton" disabled>Xuất Excel</button>
+          <button type="button" class="button contact-export" id="exportContactsButton">
+            Xuất Phone/Email
+          </button>
+          <a class="button nav-button" href="/crawler">Quản lý nguồn</a>
+        </form>
+      </header>
+
+      <main class="workspace">
+        <aside class="sidebar">
+          <div class="section-head">
+            <h2>Ngành liên quan</h2>
+            <span id="categorySummary">0 ngành</span>
+          </div>
+          <div class="category-actions">
+            <button type="button" id="selectAllButton">Chọn tất cả</button>
+            <button type="button" id="clearAllButton">Bỏ chọn</button>
+          </div>
+          <div class="category-list" id="categoryList"></div>
+        </aside>
+
+        <section class="results">
+          <div class="section-head">
+            <h2>Preview công ty</h2>
+            <span id="resultSummary">0 công ty</span>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>STT</th>
+                  <th>Tên Công Ty</th>
+                  <th>Địa Chỉ</th>
+                  <th>Số Điện Thoại</th>
+                  <th>Email</th>
+                  <th>Website</th>
+                  <th>Ngành Nghề</th>
+                  <th>Link</th>
+                </tr>
+              </thead>
+              <tbody id="companyRows"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

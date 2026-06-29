@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Đăng nhập nội bộ - IMM BDA</title>
+    <meta name="description" content="Đăng nhập nội bộ IMM BDA" />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body class="login-page">
+    <main class="login-shell">
+      <section class="login-panel" aria-labelledby="loginTitle">
+        <div class="login-brand">
+          <span class="login-brand-mark">IMM</span>
+          <div>
+            <h1 id="loginTitle">Đăng nhập nội bộ</h1>
+            <p>IMM BDA</p>
+          </div>
+        </div>
+
+        <form class="login-form" id="loginForm" novalidate>
+          <div class="login-field">
+            <label for="loginUsername">Tài khoản</label>
+            <input
+              id="loginUsername"
+              name="username"
+              type="text"
+              autocomplete="username"
+              inputmode="email"
+              spellcheck="false"
+              required
+            />
+          </div>
+
+          <div class="login-field">
+            <label for="loginPassword">Mật khẩu</label>
+            <div class="login-password-wrap">
+              <input
+                id="loginPassword"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+                required
+              />
+              <button type="button" class="login-icon-button" id="togglePassword" aria-label="Hiện mật khẩu">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M2.2 12s3.5-6 9.8-6 9.8 6 9.8 6-3.5 6-9.8 6-9.8-6-9.8-6Z" />
+                  <circle cx="12" cy="12" r="2.7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="login-row">
+            <label class="login-check">
+              <input id="loginRemember" name="remember" type="checkbox" />
+              <span>Ghi nhớ phiên</span>
+            </label>
+            <span class="login-help">Nội bộ</span>
+          </div>
+
+          <p class="login-message" id="loginMessage" role="status" aria-live="polite"></p>
+
+          <button type="submit" class="login-submit" id="loginSubmit">Đăng nhập</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="/static/login.js?v=20260629-login"></script>
+  </body>
+</html>
